@@ -231,14 +231,14 @@ export default function Home() {
 
         <section id="explore" className="border-t border-ink/10 px-5 py-14 md:px-8 lg:px-12 lg:py-20">
           <SectionIntro title={t.explore} body={t.exploreIntro} />
-          <div className="grid gap-px overflow-hidden rounded-[12px] border border-ink/10 bg-ink/10 md:grid-cols-3">
+          <div className="grid grid-cols-3 gap-[1mm] rounded-[12px]">
             {categories.map((category) => (
               <button
                 key={category}
                 type="button"
                 onClick={() => setActiveCategory(category)}
                 aria-pressed={activeCategory === category}
-                className={`min-h-24 bg-paper p-6 text-left transition hover:bg-white ${
+                className={`min-h-20 rounded-[12px] border border-ink/10 bg-paper p-4 text-left transition hover:bg-white md:min-h-24 md:p-6 ${
                   activeCategory === category ? "text-accent" : "text-ink"
                 }`}
               >
